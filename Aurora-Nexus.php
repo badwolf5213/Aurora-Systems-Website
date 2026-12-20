@@ -4,24 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030916">
-  <title>Aurora Nexus | AI-Powered 3D Creation Studio</title>
-  <meta name="description" content="Discover Aurora Nexus, the AI-powered 3D creation studio being developed by Aurora Systems for artists, builders, and OpenSim creators.">
+  <title>Nexus Studio | AI-Powered 3D Creation</title>
+  <meta name="description" content="Discover Nexus Studio, the AI-powered 3D creation studio being developed by Aurora Systems for artists, builders, and OpenSim creators.">
   <link rel="canonical" href="https://www.aurora-systems.tech/Aurora-Nexus.php">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aurora">
-  <meta property="og:title" content="Aurora Nexus | Imagine it. Create it. Bring it to life.">
+  <meta property="og:title" content="Nexus Studio | Imagine it. Create it. Bring it to life.">
   <meta property="og:description" content="A 3D creation studio in development at Aurora Systems, bringing creative modeling, classic texturing, AI assistance, and virtual-world workflows together.">
   <meta property="og:url" content="https://www.aurora-systems.tech/Aurora-Nexus.php">
-  <meta property="og:image" content="https://www.aurora-systems.tech/images/Aurora_Nexus_Wordmark.webp">
+  <meta property="og:image" content="https://www.aurora-systems.tech/images/Nexus_Banner.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aurora Nexus | AI-Powered 3D Creation Studio">
-  <meta name="twitter:description" content="Imagine it. Create it. Bring it to life. Discover the vision for Aurora Nexus, now in development.">
-  <meta name="twitter:image" content="https://www.aurora-systems.tech/images/Aurora_Nexus_Wordmark.webp">
+  <meta name="twitter:title" content="Nexus Studio | AI-Powered 3D Creation">
+  <meta name="twitter:description" content="Imagine it. Create it. Bring it to life. Discover the vision for Nexus Studio, now in development.">
+  <meta name="twitter:image" content="https://www.aurora-systems.tech/images/Nexus_Banner.png">
   <link rel="icon" href="/images/favicon.ico">
   <link rel="stylesheet" href="/styles.css?v=20261218">
   <script src="/site.js" defer></script>
 <style>
-  /* Self-contained Aurora Nexus styles, scoped to this page only.
+  /* Self-contained Nexus Studio styles, scoped to this page only.
      The rest of the website retains its own shared stylesheet. */
   .nexus-page { color:#eef6ff; }
   .nexus-page .nexus-content { padding:34px 20px 74px; }
@@ -88,8 +88,8 @@
       <article class="nexus-shell">
         <header class="nexus-hero">
           <p class="nexus-eyebrow">Aurora Systems presents</p>
-          <h1 class="sr-only">Aurora Nexus</h1>
-          <img class="nexus-wordmark" src="/images/Aurora_Nexus_Wordmark.webp" width="2048" height="682" alt="Aurora Nexus. Imagine it. Create it. Bring it to life.">
+          <h1 class="sr-only">Nexus Studio</h1>
+          <img class="nexus-wordmark" src="/images/Nexus_Banner.png" width="1899" height="724" alt="Nexus Studio. Imagine it. Create it. Bring it to life.">
           <p class="nexus-lead">A creative home for 3D artists, virtual-world builders, and people who see a world where others see an empty scene.</p>
           <p class="nexus-status"><span class="nexus-status-dot" aria-hidden="true"></span> In active development</p>
           <div class="nexus-actions">
@@ -101,7 +101,7 @@
         <section class="nexus-intro" id="nexus-vision" aria-labelledby="nexus-vision-heading">
           <p class="nexus-section-label">The vision</p>
           <h2 id="nexus-vision-heading">One studio. From the first shape to the final world.</h2>
-          <p>Aurora Nexus is an AI-powered 3D creation studio being developed by Aurora Systems. Our goal is a standalone creative workspace that brings modeling, traditional materials, scripting, project tools, and virtual-world workflows together.</p>
+          <p>Nexus Studio is an AI-powered 3D creation studio being developed by Aurora Systems. Our goal is a standalone creative workspace that brings modeling, traditional materials, scripting, project tools, and virtual-world workflows together.</p>
           <p>Inspired by real experience building for OpenSim, Nexus is being designed for creators who want freedom, precise control, and tools that support the way they build.</p>
         </section>
 
@@ -124,7 +124,7 @@
           <div>
             <p class="nexus-section-label">Meet Alice</p>
             <h2 id="nexus-alice-heading">A creative partner inside the studio.</h2>
-            <p>Alice is the integrated AI assistant being developed for Aurora Nexus. The vision is to describe an idea, ask questions, refine a design, and work with the scene without breaking your creative flow.</p>
+            <p>Alice is the integrated AI assistant being developed for Nexus Studio. The vision is to describe an idea, ask questions, refine a design, and work with the scene without breaking your creative flow.</p>
             <p>Account connections and AI-assisted modeling operations are still undergoing development and testing.</p>
           </div>
         </section>
@@ -142,7 +142,7 @@
         <section class="nexus-close" aria-labelledby="nexus-close-heading">
           <p class="nexus-section-label">Development preview</p>
           <h2 id="nexus-close-heading">Something new is taking shape.</h2>
-          <p>Aurora Nexus is a pre-release project. Features, supported formats, platform availability, and timing may change as development and testing continue. No public release date or production-ready installer has been announced.</p>
+          <p>Nexus Studio is a pre-release project. Features, supported formats, platform availability, and timing may change as development and testing continue. No public release date or production-ready installer has been announced.</p>
           <a class="nexus-button nexus-button-primary" href="/Contact.php">Get in touch with Aurora</a>
         </section>
       </article>

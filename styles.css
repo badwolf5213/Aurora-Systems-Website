@@ -316,7 +316,7 @@ body:not(.admin-embedded):not(.reader-control-embedded) .site-main {
 
 
 
-/* Aurora Nexus information page. All content styles are page-scoped. */
+/* Nexus Studio information page. All content styles are page-scoped. */
 .nexus-page { color: #eef4ff; }
 .nexus-page .nexus-content { padding-top: 36px; }
 .nexus-page .nexus-shell { width: min(1220px, 100%); padding: 0 clamp(16px, 4vw, 46px) 40px; }

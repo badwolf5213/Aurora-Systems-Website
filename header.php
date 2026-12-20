@@ -7,7 +7,7 @@
       <ul class="main-menu">
         <li class="nav-item" data-section="entertainment"><a href="/Aurora-Entertainment.php">Aurora Entertainment</a></li>
         <li class="nav-item" data-section="realms"><a href="/Aurora-Realms.php">Aurora Realms</a></li>
-        <li class="nav-item" data-section="nexus"><a href="/Aurora-Nexus.php">Aurora Nexus</a></li>
+        <li class="nav-item" data-section="nexus"><a href="/Aurora-Nexus.php">Nexus Studio</a></li>
         <li class="nav-item" data-section="shopping"><a href="/Commercial/Aurora-Shopping.php">Aurora Shopping</a></li>
         <li class="nav-item" data-section="grids"><a href="/Grids.php">Grids</a></li>
         <li class="nav-item" data-section="gallery"><a href="/gallery/">Aurora Gallery</a></li>
