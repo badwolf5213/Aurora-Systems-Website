@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Watermark placement sample</title>
+  <desc id="desc">A simple landscape used only to preview watermark placement choices.</desc>
+  <rect width="800" height="500" fill="#dfeaf2"/>
+  <rect y="330" width="800" height="170" fill="#8ca66a"/>
+  <circle cx="650" cy="105" r="58" fill="#f3cf72"/>
+  <path d="M0 350 L170 175 L285 300 L400 135 L585 330 L800 205 L800 500 L0 500 Z" fill="#70859a"/>
+  <path d="M0 385 L175 250 L300 355 L420 220 L610 375 L800 270 L800 500 L0 500 Z" fill="#a8bbc9"/>
+  <rect x="118" y="275" width="150" height="105" rx="4" fill="#ece3d0" stroke="#536a7a" stroke-width="5"/>
+  <polygon points="100,280 193,215 286,280" fill="#8c5f4a" stroke="#536a7a" stroke-width="5"/>
+  <rect x="170" y="315" width="42" height="65" fill="#8aa4b6"/>
+  <rect x="128" y="300" width="30" height="32" fill="#b8d8ea"/>
+  <rect x="225" y="300" width="30" height="32" fill="#b8d8ea"/>
+</svg>

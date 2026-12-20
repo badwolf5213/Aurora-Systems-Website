@@ -1,0 +1,26 @@
+# Gallery album media content is runtime/sync-managed, not source code.
+# Album metadata may be tracked so new empty albums can deploy without photo media.
+albums/**
+!albums/
+!albums/**/
+!albums/**/album.json
+!albums/**/.gitkeep
+trash/
+_data/
+
+# Local export/backup packages accidentally created inside gallery/.
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Local OS/editor/temp files.
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Generated patch/diff files should not live in the public gallery tree.
+*.patch
+*.diff

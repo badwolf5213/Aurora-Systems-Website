@@ -1,0 +1,38 @@
+{
+  "title": "Lakeside Boathouse",
+  "description": "Waterfront boathouse-style rental with dock spaces, boat storage, exterior stairs, and rooms overlooking the shoreline. Lakeside Boathouse is made for residents who want a simple coastal home close to the water.",
+  "cover": "rentals-lakeside-boat-house-001.webp",
+  "photos": [
+    {
+      "filename": "rentals-lakeside-boat-house-001.webp",
+      "title": "Lakeside Boat House",
+      "description": ""
+    },
+    {
+      "filename": "rentals-lakeside-boat-house-002.webp",
+      "title": "Lakeside Boat House",
+      "description": ""
+    },
+    {
+      "filename": "rentals-lakeside-boat-house-003.webp",
+      "title": "Lakeside Boat House",
+      "description": ""
+    },
+    {
+      "filename": "rentals-lakeside-boat-house-004.webp",
+      "title": "Lakeside Boat House",
+      "description": ""
+    },
+    {
+      "filename": "rentals-lakeside-boat-house-005.webp",
+      "title": "Lakeside Boat House",
+      "description": ""
+    },
+    {
+      "filename": "rentals-lakeside-boat-house-006.webp",
+      "title": "Lakeside Boat House",
+      "description": ""
+    }
+  ],
+  "header_image": "Lakeside_Boathouse_Head_2048x700.webp"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Forest Cottage",
+  "description": "Quiet woodland cottage with dark siding, teal accents, large windows, and warm rustic rooms. Set among trees near the water, Forest Cottage feels sheltered and peaceful while still offering a comfortable rental layout.",
+  "cover": "rentals-forest-cottage-001.webp",
+  "photos": [
+    {
+      "filename": "rentals-forest-cottage-001.webp",
+      "title": "Forest Cottage",
+      "description": ""
+    },
+    {
+      "filename": "rentals-forest-cottage-002.webp",
+      "title": "Forest Cottage",
+      "description": ""
+    },
+    {
+      "filename": "rentals-forest-cottage-003.webp",
+      "title": "Forest Cottage",
+      "description": ""
+    },
+    {
+      "filename": "rentals-forest-cottage-004.webp",
+      "title": "Forest Cottage",
+      "description": ""
+    },
+    {
+      "filename": "rentals-forest-cottage-005.webp",
+      "title": "Forest Cottage",
+      "description": ""
+    }
+  ],
+  "header_image": "Forest_Cottage_Head_2048x700.webp"
+}

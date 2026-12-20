@@ -1,0 +1,23 @@
+{
+  "title": "AuroraRents",
+  "description": "Rental management tools built for Aurora properties, with controls for tenants, renewals, prim limits, and region-ready rental workflows.",
+  "cover": "products-aurorarents-001.webp",
+  "photos": [
+    {
+      "filename": "products-aurorarents-001.webp",
+      "title": "AuroraRents",
+      "description": ""
+    },
+    {
+      "filename": "products-aurorarents-002.webp",
+      "title": "AuroraRents",
+      "description": ""
+    },
+    {
+      "filename": "products-aurorarents-003.webp",
+      "title": "AuroraRents",
+      "description": ""
+    }
+  ],
+  "header_image": "AuroraRents_Head_2048x700.webp"
+}

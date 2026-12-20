@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /gallery/admin/
+Allow: /gallery/admin/admin.css$
+Disallow: /comments/
+Disallow: /template.html
+
+Sitemap: https://www.aurora-systems.tech/sitemap.xml

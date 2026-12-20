@@ -1,0 +1,6 @@
+# Protected Gallery runtime data.
+# Everything in this directory is generated or administrator-managed at runtime.
+# Keep only this policy file and the web-deny file in Git.
+*
+!.gitignore
+!.htaccess

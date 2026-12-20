@@ -1,0 +1,38 @@
+{
+  "title": "AuroraVend",
+  "description": "Vendor system projects and sales tools for Aurora shops, product displays, and OpenSim creators.",
+  "cover": "products-vendors-001.webp",
+  "photos": [
+    {
+      "filename": "products-vendors-001.webp",
+      "title": "Vendors",
+      "description": ""
+    },
+    {
+      "filename": "products-vendors-002.webp",
+      "title": "Vendors",
+      "description": ""
+    },
+    {
+      "filename": "products-vendors-003.webp",
+      "title": "Vendors",
+      "description": ""
+    },
+    {
+      "filename": "products-vendors-004.webp",
+      "title": "Vendors",
+      "description": ""
+    },
+    {
+      "filename": "products-vendors-005.webp",
+      "title": "Vendors",
+      "description": ""
+    },
+    {
+      "filename": "products-vendors-006.webp",
+      "title": "Vendors",
+      "description": ""
+    }
+  ],
+  "header_image": "AuroraVend_Head_2048x700.webp"
+}

@@ -1,0 +1,6 @@
+# Protected shared comments/auth runtime data.
+# Everything in this directory is generated at runtime.
+# Keep only this policy file and the web-deny file in Git.
+*
+!.gitignore
+!.htaccess

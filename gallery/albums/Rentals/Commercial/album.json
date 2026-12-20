@@ -1,0 +1,18 @@
+{
+  "title": "Commercial Rentals",
+  "description": "Commercial rental spaces for Aurora shops, vendors, plaza storefronts, square businesses, and creator displays.",
+  "cover": "rentals-commercial-001.webp",
+  "photos": [
+    {
+      "filename": "rentals-commercial-001.webp",
+      "title": "Aurora Plaza",
+      "description": ""
+    },
+    {
+      "filename": "rentals-commercial-002.webp",
+      "title": "Aurora Square",
+      "description": ""
+    }
+  ],
+  "header_image": "Commercial_Rentals_Head_2048x700.webp"
+}

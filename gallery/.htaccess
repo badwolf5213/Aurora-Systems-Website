@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Gallery content images only. UI assets, logos, CSS backgrounds, previews, and
+# admin sample images are outside albums/ and are not rewritten.
+RewriteRule ^albums/(.+\.(?:jpe?g|png|gif|webp))$ image.php?path=$1 [L,QSA,NC,B]

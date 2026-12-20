@@ -1,0 +1,15 @@
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+RewriteEngine On
+
+# Legacy homepage URL uses the existing canonical homepage.
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Legal pages moved into /legal/. Keep their old URLs working.
+RewriteRule ^(Cookies|DMCA|Privacy|Terms)\.(?:html|php)$ /legal/$1.php [R=301,L]
+
+# Redirect old HTML URLs only when the corresponding PHP file exists.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html(?:[?\s]) [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^(.+)\.html$ /$1.php [R=301,L,NE]
